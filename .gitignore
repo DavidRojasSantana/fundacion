@@ -1,0 +1,30 @@
+# Variables de entorno locales (no subir credenciales reales a Git)
+.env
+
+# Backend Java / Maven
+backend/target/
+*.class
+*.jar
+*.war
+
+# Frontend Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Servicio IA Python (Fase 3)
+ai-service/__pycache__/
+ai-service/.venv/
+*.pyc
+*.joblib
+
+# Archivos subidos localmente
+uploads/
+
+# IDEs y Sistema Operativo
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log

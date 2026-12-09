@@ -1,0 +1,23 @@
+rango_edad,area_consulta,sintomas,tiempo_evolucion,nivel_prioridad
+0-2 años,Lenguaje,no balbucea ni responde a su nombre,1 a 6 meses,Recomendable agendar valoración profesional
+0-2 años,Deglución,se ahoga al tomar leche y tose seguido,Menos de 1 mes,Atención prioritaria recomendada con especialista
+3-5 años,Habla,cambia la r por la l al hablar,Más de 6 meses,Orientación preventiva y observación acompañada
+3-5 años,Lenguaje,usa pocas palabras y no arma frases,Más de 6 meses,Recomendable agendar valoración profesional
+3-5 años,Audición,no responde cuando lo llaman desde lejos,1 a 6 meses,Recomendable agendar valoración profesional
+3-5 años,Fluidez,repite silabas al iniciar palabras,Menos de 1 mes,Orientación preventiva y observación acompañada
+6-12 años,Fluidez,tartamudeo con tension y evita hablar,Más de 6 meses,Recomendable agendar valoración profesional
+6-12 años,Voz,voz ronca despues de gritar en recreo,Menos de 1 mes,Orientación preventiva y observación acompañada
+6-12 años,Lectoescritura,confunde letras b y d al leer,Más de 6 meses,Recomendable agendar valoración profesional
+6-12 años,Deglución,dolor y atoramiento al tragar solidos,Menos de 1 mes,Atención prioritaria recomendada con especialista
+13-17 años,Voz,disfonia persistente y cansancio vocal,Más de 6 meses,Recomendable agendar valoración profesional
+13-17 años,Habla,habla rapida poco entendible,1 a 6 meses,Orientación preventiva y observación acompañada
+18-59 años,Voz,perdida subita de la voz,Menos de 1 mes,Atención prioritaria recomendada con especialista
+18-59 años,Voz,ronquera leve por uso profesional,1 a 6 meses,Orientación preventiva y observación acompañada
+18-59 años,Audición,zumbido y dificultad para oir conversaciones,1 a 6 meses,Recomendable agendar valoración profesional
+18-59 años,Deglución,aspiracion de liquidos y tos al comer,Menos de 1 mes,Atención prioritaria recomendada con especialista
+60+ años,Lenguaje,dificultad subita para encontrar palabras,Menos de 1 mes,Atención prioritaria recomendada con especialista
+60+ años,Audición,sube mucho el volumen del televisor,Más de 6 meses,Recomendable agendar valoración profesional
+60+ años,Deglución,se atora con frecuencia con alimentos,1 a 6 meses,Atención prioritaria recomendada con especialista
+60+ años,Voz,voz debil y temblorosa,Más de 6 meses,Recomendable agendar valoración profesional
+3-5 años,Habla,omite algunos sonidos finales,1 a 6 meses,Orientación preventiva y observación acompañada
+6-12 años,Lenguaje,le cuesta seguir instrucciones largas,1 a 6 meses,Recomendable agendar valoración profesional
